@@ -1,0 +1,75 @@
+<svg width="1800" height="1100" viewBox="0 0 1800 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1800" height="1100" fill="#12343B"/>
+  <path d="M0 0H1800V1100H0V0Z" fill="url(#sky)"/>
+  <path d="M0 759C260 706 421 763 641 737C896 707 1036 585 1304 614C1491 634 1627 720 1800 690V1100H0V759Z" fill="#174B52"/>
+  <path d="M0 827C233 782 407 839 629 821C855 803 1030 699 1259 722C1457 742 1606 837 1800 799V1100H0V827Z" fill="#1D5963"/>
+  <g opacity=".26">
+    <circle cx="1463" cy="185" r="224" fill="#D6A33A"/>
+    <circle cx="1463" cy="185" r="334" fill="#D6A33A" opacity=".14"/>
+  </g>
+  <g stroke="#E8EEF2" stroke-opacity=".18" stroke-width="2">
+    <path d="M92 805H1712"/>
+    <path d="M115 854H1685"/>
+    <path d="M147 903H1626"/>
+  </g>
+  <g fill="#B9D5D1">
+    <rect x="1142" y="268" width="70" height="557" rx="5"/>
+    <rect x="1243" y="350" width="58" height="475" rx="5"/>
+    <rect x="1368" y="226" width="84" height="599" rx="5"/>
+    <rect x="1514" y="446" width="52" height="379" rx="5"/>
+  </g>
+  <g fill="#6D9B99">
+    <rect x="1133" y="328" width="88" height="14"/>
+    <rect x="1133" y="459" width="88" height="14"/>
+    <rect x="1133" y="592" width="88" height="14"/>
+    <rect x="1235" y="431" width="76" height="12"/>
+    <rect x="1235" y="559" width="76" height="12"/>
+    <rect x="1356" y="306" width="108" height="14"/>
+    <rect x="1356" y="474" width="108" height="14"/>
+    <rect x="1356" y="642" width="108" height="14"/>
+  </g>
+  <g stroke="#B9D5D1" stroke-opacity=".72" stroke-width="16" stroke-linecap="round">
+    <path d="M271 817H1142"/>
+    <path d="M301 744H872C962 744 982 692 1078 692H1243"/>
+    <path d="M421 890H1120C1227 890 1279 824 1374 824H1667"/>
+    <path d="M690 817V688"/>
+    <path d="M846 817V744"/>
+    <path d="M1004 817V692"/>
+  </g>
+  <g fill="#C65A2E">
+    <rect x="238" y="656" width="122" height="170" rx="6"/>
+    <rect x="395" y="606" width="152" height="220" rx="6"/>
+    <rect x="602" y="555" width="128" height="271" rx="6"/>
+    <rect x="786" y="632" width="156" height="194" rx="6"/>
+  </g>
+  <g fill="#D6A33A">
+    <rect x="250" y="684" width="98" height="18"/>
+    <rect x="250" y="724" width="98" height="18"/>
+    <rect x="411" y="641" width="120" height="20"/>
+    <rect x="411" y="688" width="120" height="20"/>
+    <rect x="411" y="735" width="120" height="20"/>
+    <rect x="617" y="598" width="98" height="20"/>
+    <rect x="617" y="652" width="98" height="20"/>
+    <rect x="617" y="706" width="98" height="20"/>
+    <rect x="802" y="673" width="124" height="20"/>
+    <rect x="802" y="724" width="124" height="20"/>
+  </g>
+  <g stroke="#6D9B99" stroke-width="10" stroke-linecap="round">
+    <path d="M1238 825V215"/>
+    <path d="M1240 215L1271 170"/>
+    <path d="M1238 215L1207 170"/>
+    <path d="M1492 825V291"/>
+    <path d="M1492 291L1520 249"/>
+    <path d="M1492 291L1464 249"/>
+  </g>
+  <g fill="#EEF3F3" opacity=".2">
+    <path d="M1225 148C1269 122 1315 135 1342 168C1379 214 1449 207 1487 166C1530 120 1605 128 1642 182C1675 230 1744 237 1800 202V0H1225V148Z"/>
+  </g>
+  <defs>
+    <linearGradient id="sky" x1="1625" y1="56" x2="517" y2="1083" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#25666A"/>
+      <stop offset=".5" stop-color="#174B52"/>
+      <stop offset="1" stop-color="#12343B"/>
+    </linearGradient>
+  </defs>
+</svg>

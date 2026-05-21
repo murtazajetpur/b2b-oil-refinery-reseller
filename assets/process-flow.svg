@@ -1,0 +1,37 @@
+<svg width="760" height="360" viewBox="0 0 760 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">RFQ to delivery process flow</title>
+  <desc id="desc">A four step industrial procurement flow from requirement sharing to order follow-up.</desc>
+  <rect width="760" height="360" rx="8" fill="#12343B"/>
+  <path d="M0 261C101 219 181 234 282 257C406 285 493 303 760 235V360H0V261Z" fill="#1D5963"/>
+  <path d="M0 300C120 260 222 288 330 309C448 332 565 329 760 279V360H0V300Z" fill="#2C9A95" fill-opacity=".52"/>
+  <g stroke="#D6A33A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M125 172H269"/>
+    <path d="M254 158L270 172L254 186"/>
+    <path d="M310 172H454"/>
+    <path d="M439 158L455 172L439 186"/>
+    <path d="M496 172H640"/>
+    <path d="M625 158L641 172L625 186"/>
+  </g>
+  <g>
+    <rect x="52" y="98" width="128" height="132" rx="8" fill="#FFFFFF"/>
+    <rect x="238" y="98" width="128" height="132" rx="8" fill="#FFFFFF"/>
+    <rect x="424" y="98" width="128" height="132" rx="8" fill="#FFFFFF"/>
+    <rect x="610" y="98" width="98" height="132" rx="8" fill="#FFFFFF"/>
+  </g>
+  <g font-family="Arial, sans-serif" letter-spacing="0">
+    <text x="78" y="136" fill="#B13421" font-size="26" font-weight="700">01</text>
+    <text x="264" y="136" fill="#B13421" font-size="26" font-weight="700">02</text>
+    <text x="450" y="136" fill="#B13421" font-size="26" font-weight="700">03</text>
+    <text x="636" y="136" fill="#B13421" font-size="26" font-weight="700">04</text>
+    <text x="78" y="168" fill="#17333A" font-size="15" font-weight="700">Share</text>
+    <text x="78" y="190" fill="#17333A" font-size="15" font-weight="700">Requirement</text>
+    <text x="264" y="168" fill="#17333A" font-size="15" font-weight="700">Confirm</text>
+    <text x="264" y="190" fill="#17333A" font-size="15" font-weight="700">Feasibility</text>
+    <text x="450" y="168" fill="#17333A" font-size="15" font-weight="700">Coordinate</text>
+    <text x="450" y="190" fill="#17333A" font-size="15" font-weight="700">Quote</text>
+    <text x="636" y="168" fill="#17333A" font-size="15" font-weight="700">Follow</text>
+    <text x="636" y="190" fill="#17333A" font-size="15" font-weight="700">Order</text>
+    <text x="52" y="60" fill="#FFFFFF" font-size="26" font-weight="700">Industrial RFQ workflow</text>
+    <text x="52" y="82" fill="#D6A33A" font-size="14" font-weight="700">Built for technical procurement conversations</text>
+  </g>
+</svg>
